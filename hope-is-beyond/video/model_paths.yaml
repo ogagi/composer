@@ -1,0 +1,5 @@
+wan_local:
+  base_path: C:/Models/Wan2.2-5B/split_files
+  diffusion_models: diffusion_models
+  text_encoders: text_encoders
+  vae: vae

@@ -1,0 +1,4 @@
+# Generated Blender frames and scene backups
+frames/
+frames-clear/
+*.blend1
